@@ -1,0 +1,162 @@
+
+/* -----------------------------
+   🌤️ Style for Computer Organization Quiz
+   ----------------------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@400;600&display=swap');
+
+body {
+  font-family: "Prompt", sans-serif;
+  background: linear-gradient(135deg, #a0d8ff, #e0f7ff);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.quiz-container {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 480px;
+  max-width: 90%;
+  padding: 30px 40px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+h1 {
+  color: #007bff;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #333;
+  font-size: 20px;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.choice {
+  background: #f0faff;
+  border: 2px solid #b6e0ff;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.choice:hover {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.choice.selected {
+  background: #007bff;
+  color: white;
+}
+
+#next-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+#next-btn:hover {
+  background: #1f8b39;
+}
+
+.hidden {
+  display: none;
+}
+
+#result-box {
+  color: #333;
+}
+
+#score {
+  font-size: 20px;
+  font-weight: 600;
+  color: #007bff;
+}
+
+#answer-list {
+  text-align: left;
+  margin-top: 20px;
+  background: #f8fbff;
+  border-radius: 10px;
+  padding: 15px;
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #d6eaff;
+}
+
+#answer-list p {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+button {
+  font-family: inherit;
+}
+
+.answer-block h3 {
+  color: #007bff;
+  margin-bottom: 8px;
+}
+
+.answer-block p {
+  color: #333;
+  font-size: 15px;
+}
+
+#scoreText {
+  font-size: 18px;
+  font-weight: bold;
+  color: #28a745;
+  margin-bottom: 20px;
+}
+
+.answer-block {
+  background: #f8fbff;
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.answer-block h3 {
+  color: #007bff;
+  margin-bottom: 6px;
+}
+
+#result-box button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#result-box button:hover {
+  background: #005fc1;
+}

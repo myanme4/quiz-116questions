@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แบบทดสอบ Computer Organization</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+    <h1>🧠 แบบทดสอบ Computer Organization</h1>
+
+    <div id="quiz-box">
+      <h2 id="question">คำถามจะปรากฏที่นี่</h2>
+
+      <div class="choices">
+        <button class="choice" onclick="selectAnswer('A')">A</button>
+        <button class="choice" onclick="selectAnswer('B')">B</button>
+        <button class="choice" onclick="selectAnswer('C')">C</button>
+        <button class="choice" onclick="selectAnswer('D')">D</button>
+      </div>
+
+      <button id="next-btn" onclick="nextQuestion()">ข้อต่อไป ➜</button>
+    </div>
+
+    <div id="result-box" class="hidden">
+      <h2>🎯 สรุปผลการทำแบบทดสอบ</h2>
+      <p id="score"></p>
+      <div id="answer-list"></div>
+      <button onclick="restartQuiz()">เริ่มทำใหม่</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
